@@ -1,0 +1,54 @@
+{
+  "logos": [
+    { "name": "React", "src": "https://cdn.simpleicons.org/react/ABDAFF" },
+    { "name": "Next.js", "src": "https://cdn.simpleicons.org/nextdotjs/F6F8FF" },
+    { "name": "JavaScript", "src": "https://cdn.simpleicons.org/javascript/ABDAFF" },
+    { "name": "TypeScript", "src": "https://cdn.simpleicons.org/typescript/ABDAFF" },
+    { "name": "Node.js", "src": "https://cdn.simpleicons.org/nodedotjs/ABDAFF" },
+    { "name": "Express", "src": "https://cdn.simpleicons.org/express/F6F8FF" },
+    { "name": "MongoDB", "src": "https://cdn.simpleicons.org/mongodb/ABDAFF" },
+    { "name": "Git", "src": "https://cdn.simpleicons.org/git/ABDAFF" },
+    { "name": "Linux", "src": "https://cdn.simpleicons.org/linux/F6F8FF" },
+    { "name": "WordPress", "src": "https://cdn.simpleicons.org/wordpress/ABDAFF" },
+    { "name": "Figma", "src": "https://cdn.simpleicons.org/figma/ABDAFF" },
+    { "name": "Framer", "src": "https://cdn.simpleicons.org/framer/F6F8FF" }
+  ],
+  "folders": [
+    {
+      "title": "Frontend",
+      "icon": "code",
+      "skills": [
+        { "name": "React.js", "category": "JS Library" },
+        { "name": "Next.js", "category": "React Framework" },
+        { "name": "JavaScript (ES6+)", "category": "Programming Language" },
+        { "name": "TypeScript", "category": "Programming Language" },
+        { "name": "Framer Motion", "category": "Animation Framework" }
+      ]
+    },
+    {
+      "title": "Backend & Tools",
+      "icon": "settings",
+      "skills": [
+        { "name": "Git", "category": "Version Control" },
+        { "name": "Linux", "category": "Operating System" },
+        { "name": "MongoDB", "category": "Database" },
+        { "name": "Node.js", "category": "Backend" },
+        { "name": "Server-side Tracking", "category": "Analytics" },
+        { "name": "Express.js", "category": "Node.js Framework" }
+      ]
+    },
+    {
+      "title": "Visual & Others",
+      "icon": "palette",
+      "skills": [
+        { "name": "Graphics Design", "category": "Creative" },
+        { "name": "Logo Design", "category": "Branding" },
+        { "name": "Banner Design", "category": "Creative" },
+        { "name": "Website Audit", "category": "Quality" },
+        { "name": "SEO", "category": "Growth" },
+        { "name": "Basic Marketing", "category": "Growth" }
+      ]
+    }
+  ],
+  "note": "Hover the folders to see their containing skills"
+}

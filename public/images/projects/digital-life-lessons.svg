@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07111f"/>
+      <stop offset="50%" stop-color="#123b6d"/>
+      <stop offset="100%" stop-color="#05070d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="75%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="1600" fill="url(#bg)"/>
+  <rect width="1200" height="1600" fill="url(#glow)"/>
+  <g stroke="#abdaff" stroke-opacity="0.16" stroke-width="2" fill="none">
+    <rect x="760" y="220" width="260" height="320" rx="24"/>
+    <rect x="820" y="280" width="260" height="320" rx="24"/>
+    <rect x="700" y="340" width="260" height="320" rx="24"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f6f8ff">
+    <text x="100" y="980" font-size="44" fill="#abdaff" letter-spacing="10">FULL-STACK SOCIAL PLATFORM</text>
+    <text x="96" y="1085" font-size="118" font-weight="700">Digital Life</text>
+    <text x="96" y="1205" font-size="118" font-weight="700">Lessons</text>
+    <text x="100" y="1295" font-size="38" fill="#d8e9ff" opacity="0.82">Share stories. Learn from people.</text>
+  </g>
+</svg>

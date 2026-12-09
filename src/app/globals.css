@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --brand-blue: #1e3fd8;
+  --brand-white: #f6f8ff;
+  --brand-sky: #abdaff;
+  --brand-cyan: #38bdf8;
+  --brand-ink: #05070d;
+
+  --background: var(--brand-ink);
+  --foreground: var(--brand-white);
+}
+
+@theme inline {
+  --color-brand-blue: var(--brand-blue);
+  --color-brand-white: var(--brand-white);
+  --color-brand-sky: var(--brand-sky);
+  --color-brand-cyan: var(--brand-cyan);
+  --color-brand-ink: var(--brand-ink);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+}
+
+@keyframes logo-loop {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+
+html {
+  background: var(--background);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+}

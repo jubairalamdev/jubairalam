@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06131a"/>
+      <stop offset="55%" stop-color="#1a5f8a"/>
+      <stop offset="100%" stop-color="#05070d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="70%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#abdaff" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#abdaff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="1600" fill="url(#bg)"/>
+  <rect width="1200" height="1600" fill="url(#glow)"/>
+  <g fill="none" stroke="#abdaff" stroke-opacity="0.28" stroke-width="3">
+    <path d="M760 240 C 700 240, 660 290, 660 360 L 660 620 C 700 590, 760 590, 820 620 L 820 360 C 820 290, 800 240, 760 240 Z"/>
+    <path d="M820 240 C 880 240, 940 290, 940 360 L 940 620 C 900 590, 860 590, 820 620"/>
+    <path d="M700 340 L 790 340 M700 400 L 790 400 M700 460 L 790 460"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f6f8ff">
+    <text x="100" y="980" font-size="44" fill="#abdaff" letter-spacing="10">FRONTEND LIBRARY APP</text>
+    <text x="96" y="1100" font-size="132" font-weight="700">Cloud Read</text>
+    <text x="100" y="1190" font-size="38" fill="#d8e9ff" opacity="0.82">A clean, functional library experience.</text>
+  </g>
+</svg>

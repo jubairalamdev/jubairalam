@@ -1,0 +1,32 @@
+{
+  "projects": [
+    {
+      "title": "AI Pather",
+      "description": "AI Pather is an AI-powered zero to job readiness adaptive career learning platform with many learning tools.",
+      "image": "/images/projects/Ai-Pather.png",
+      "liveUrl": "https://digital-life-lessons-flame.vercel.app/",
+      "githubUrl": "https://github.com/jubairalamdev/digital-life-lessons-a10/tree/master"
+    },
+    {
+      "title": "Digital Life Lessons",
+      "description": "Digital Life Lessons is a Full Stack MERN Project with every social media like features available.",
+      "image": "/images/projects/digital-life-lessons.png",
+      "liveUrl": "https://digital-life-lessons-flame.vercel.app/",
+      "githubUrl": "https://github.com/jubairalamdev/digital-life-lessons-a10/tree/master"
+    },
+    {
+      "title": "Paw Pals",
+      "description": "A home for every pets to get adopted with their best buddies. This website covers a economical system.",
+      "image": "/images/projects/paw-pals.png",
+      "liveUrl": "https://paw-pals-a9.vercel.app/",
+      "githubUrl": "https://github.com/jubairalamdev/Paw-Pals-A9"
+    },
+    {
+      "title": "Cloud Read",
+      "description": "Cloud Read is a Fully Frontend project focusing on a library website system that is fully functional",
+      "image": "/images/projects/cloud-read.png",
+      "liveUrl": "https://dev-board-react-by-jubair-alam.netlify.app/",
+      "githubUrl": "https://github.com/jubairalamdev/dev-board"
+    }
+  ]
+}

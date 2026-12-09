@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#140f2b"/>
+      <stop offset="55%" stop-color="#3a4ccf"/>
+      <stop offset="100%" stop-color="#05070d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="35%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#f6f8ff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f6f8ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="1600" fill="url(#bg)"/>
+  <rect width="1200" height="1600" fill="url(#glow)"/>
+  <g transform="translate(760 380)" fill="none" stroke="#abdaff" stroke-opacity="0.35" stroke-width="10" stroke-linecap="round">
+    <ellipse cx="0" cy="0" rx="120" ry="90"/>
+    <circle cx="-45" cy="-20" r="10" fill="#abdaff" stroke="none"/>
+    <circle cx="45" cy="-20" r="10" fill="#abdaff" stroke="none"/>
+    <path d="M-30 35 Q0 60 30 35"/>
+    <path d="M-85 -70 L-45 -110 L-10 -75"/>
+    <path d="M85 -70 L45 -110 L10 -75"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f6f8ff">
+    <text x="100" y="980" font-size="44" fill="#abdaff" letter-spacing="10">PET ADOPTION PLATFORM</text>
+    <text x="96" y="1100" font-size="132" font-weight="700">Paw Pals</text>
+    <text x="100" y="1190" font-size="38" fill="#d8e9ff" opacity="0.82">A home for every pet.</text>
+  </g>
+</svg>

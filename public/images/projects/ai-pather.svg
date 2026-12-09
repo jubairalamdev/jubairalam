@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1638"/>
+      <stop offset="55%" stop-color="#1e3fd8"/>
+      <stop offset="100%" stop-color="#05070d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="30%" cy="25%" r="60%">
+      <stop offset="0%" stop-color="#abdaff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#abdaff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="1600" fill="url(#bg)"/>
+  <rect width="1200" height="1600" fill="url(#glow)"/>
+  <circle cx="860" cy="360" r="260" fill="none" stroke="#abdaff" stroke-opacity="0.18" stroke-width="2"/>
+  <circle cx="860" cy="360" r="360" fill="none" stroke="#abdaff" stroke-opacity="0.1" stroke-width="2"/>
+  <path d="M120 1180 C 320 980, 520 1320, 760 1120 S 1040 980, 1120 1080" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="3"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f6f8ff">
+    <text x="100" y="980" font-size="44" fill="#abdaff" letter-spacing="10">AI CAREER PLATFORM</text>
+    <text x="96" y="1095" font-size="132" font-weight="700">AI Pather</text>
+    <text x="100" y="1185" font-size="38" fill="#d8e9ff" opacity="0.82">Learn. Adapt. Get job-ready.</text>
+  </g>
+  <g fill="#abdaff" fill-opacity="0.16" stroke="#abdaff" stroke-opacity="0.35">
+    <rect x="100" y="1260" rx="22" ry="22" width="170" height="64"/>
+    <rect x="290" y="1260" rx="22" ry="22" width="120" height="64"/>
+    <rect x="430" y="1260" rx="22" ry="22" width="210" height="64"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#f6f8ff">
+    <text x="145" y="1302">Next.js</text>
+    <text x="330" y="1302">AI</text>
+    <text x="472" y="1302">PostgreSQL</text>
+  </g>
+</svg>
