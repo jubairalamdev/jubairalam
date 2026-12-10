@@ -1,4 +1,4 @@
-﻿/* eslint-disable @next/next/no-img-element */
+/* eslint-disable @next/next/no-img-element */
 'use client';
 
 import { useRef, useEffect, useState, useCallback } from 'react';
@@ -59,8 +59,24 @@ const AccordionGallery = ({
   const tlRef = useRef(null);
   const firstRunRef = useRef(true);
   const mediaSizeRef = useRef(320);
+  const [narrow, setNarrow] = useState(false);
+
+  useEffect(() => {
+    if (typeof window === 'undefined' || !window.matchMedia) return;
+    const m = window.matchMedia('(max-width: 520px), (pointer: coarse)');
+    const update = () => setNarrow(m.matches);
+    update();
+    m.addEventListener?.('change', update);
+    m.addListener?.(update);
+    return () => {
+      m.removeEventListener?.('change', update);
+      m.removeListener?.(update);
+    };
+  }, []);
 
   const vertical = orientation === 'vertical';
+  const verticalLayout = vertical || narrow;
+  const effectiveTrigger = narrow ? 'click' : trigger;
   const count = items.length;
   const [active, setActive] = useState(Math.min(Math.max(defaultIndex, 0), Math.max(count - 1, 0)));
 
@@ -100,7 +116,7 @@ const AccordionGallery = ({
         const actions = actionRefs.current[i];
 
         const rot = isActive ? 0 : i < active ? tilt : -tilt;
-        const rotProp = vertical ? { rotateX: -rot } : { rotateY: rot };
+        const rotProp = verticalLayout ? { rotateX: -rot } : { rotateY: rot };
 
         tl.to(panel, { flexGrow: isActive ? grow : 1, ...rotProp, duration: dur, ease }, 0);
 
@@ -113,8 +129,8 @@ const AccordionGallery = ({
             {
               xPercent: -50,
               yPercent: -50,
-              x: vertical ? 0 : isActive ? 0 : shift,
-              y: vertical ? (isActive ? 0 : shift) : 0,
+              x: verticalLayout ? 0 : isActive ? 0 : shift,
+              y: verticalLayout ? (isActive ? 0 : shift) : 0,
               '--ag-gray': gray,
               '--ag-dim': isActive ? 0 : 0.35,
               duration: dur,
@@ -152,7 +168,7 @@ const AccordionGallery = ({
       expandRatio,
       duration,
       ease,
-      vertical,
+      verticalLayout,
       tilt,
       parallax,
       grayscale,
@@ -168,7 +184,7 @@ const AccordionGallery = ({
 
     const measure = () => {
       const rect = el.getBoundingClientRect();
-      const total = vertical ? rect.height : rect.width;
+      const total = verticalLayout ? rect.height : rect.width;
       const usable = Math.max(total - gap * (count - 1), 120);
       const size = Math.max(140, usable * Math.min(Math.max(expandRatio, 0.2), 0.9) * 1.22);
       mediaSizeRef.current = size;
@@ -180,7 +196,7 @@ const AccordionGallery = ({
     const ro = new ResizeObserver(measure);
     ro.observe(el);
     return () => ro.disconnect();
-  }, [applyLayout, gap, count, expandRatio, vertical]);
+  }, [applyLayout, gap, count, expandRatio, verticalLayout]);
 
   useEffect(() => {
     applyLayout(!firstRunRef.current);
@@ -195,12 +211,12 @@ const AccordionGallery = ({
   );
 
   const handleEnter = i => {
-    if (trigger === 'hover') setActiveIndex(i);
+    if (effectiveTrigger === 'hover') setActiveIndex(i);
   };
 
   const handleClick = (i, e) => {
     if (e.target.closest('.ag-panel__action')) return;
-    if (i !== active) {
+    if (effectiveTrigger === 'click' || i !== active) {
       e.preventDefault();
       setActiveIndex(i);
     }
@@ -219,14 +235,14 @@ const AccordionGallery = ({
   return (
     <div
       ref={rootRef}
-      className={`accordion-gallery${vertical ? ' accordion-gallery--vertical' : ''}${className ? ` ${className}` : ''}`}
+      className={`accordion-gallery${verticalLayout ? ' accordion-gallery--vertical' : ''}${className ? ` ${className}` : ''}`}
       style={{
         '--ag-accent': accentColor,
         '--ag-overlay': overlayColor,
         '--ag-text': textColor,
         '--ag-gap': `${gap}px`,
         '--ag-radius': `${radius}px`,
-        height: vertical ? `${Math.round(height * 1.6)}px` : `${height}px`
+        height: verticalLayout ? `${Math.round(height * (narrow ? 1.3 : 1.6))}px` : `${height}px`
       }}
       role="list"
       aria-label="Project gallery"

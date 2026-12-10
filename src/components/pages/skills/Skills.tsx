@@ -52,7 +52,7 @@ export default function Skills() {
     <section
       id="skills"
       aria-labelledby="skills-heading"
-      className="relative overflow-hidden bg-brand-ink px-5 py-20 sm:px-8 sm:py-24 lg:py-28"
+      className="relative overflow-hidden bg-brand-ink px-5 py-20 sm:px-8 sm:py-24 lg:min-h-[100svh] lg:snap-start lg:snap-always lg:py-28"
     >
       <div className="relative mx-auto w-full max-w-6xl">
         <div className="mx-auto max-w-2xl text-center">

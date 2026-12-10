@@ -39,7 +39,7 @@ export default function SecondaryBtn({
       shineFade={36}
       thickness={1.2}
       glow={0.8}
-      followMouse
+      followMouse={false}
       proximity={240}
       className={["font-medium", className].filter(Boolean).join(" ")}
       onClick={createActionHandler(href, onClick)}

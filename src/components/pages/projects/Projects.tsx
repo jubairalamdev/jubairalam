@@ -27,7 +27,7 @@ export default function Projects() {
     <section
       id="projects"
       aria-labelledby="projects-heading"
-      className="relative overflow-hidden bg-brand-ink px-5 py-20 sm:px-8 sm:py-24 lg:py-28"
+      className="relative overflow-hidden bg-brand-ink px-5 py-20 sm:px-8 sm:py-24 lg:min-h-[100svh] lg:snap-start lg:snap-always lg:py-28"
     >
       <div
         aria-hidden="true"

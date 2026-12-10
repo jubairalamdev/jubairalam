@@ -1,0 +1,22 @@
+{
+  "subtitle": "",
+  "heading": "Design-minded developer, building with purpose.",
+  "paragraphs": [
+    "I'm Jubair Alam, a web developer who enjoys turning ideas into clean, useful, and memorable digital experiences.",
+    "I care about both how things work and how they feel — blending solid frontend engineering with an eye for design, detail, and usability."
+  ],
+  "highlights": [
+    { "label": "Focus", "value": "Frontend & Full-Stack Web" },
+    { "label": "Approach", "value": "Clean UI, real-world solutions" }
+  ],
+  "primaryAction": { "label": "Let's talk", "href": "#contact" },
+  "secondaryAction": {
+    "label": "GitHub",
+    "href": "https://github.com/jubairalamdev"
+  },
+  "image": {
+    "src": "/about/mask-image.jpg",
+    "maskSrc": "/about/mask.svg",
+    "alt": "Portrait of Jubair Alam"
+  }
+}

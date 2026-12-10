@@ -40,7 +40,7 @@ export default function HeroContent({
           height={1500}
           preload
           fetchPriority="high"
-          className="relative w-94 sm:w-112 -mb-22 z-1 mask-b-from-70% mask-b-to-100%"
+          className="relative w-84 sm:w-112 -mb-22 z-1 mask-b-from-70% mask-b-to-100%"
         />
       </div>
 <div className="z-2">
@@ -53,13 +53,13 @@ export default function HeroContent({
       />
 
       <SectionHeading 
-        className="mt-4 max-w-2xl text-xl font-medium uppercase text-brand-sky" 
+        className="mt-4 max-w-2xl text-sm md:text-xl font-medium uppercase text-brand-sky" 
         text={designation} 
       />
 
       <Description
         text={text}
-        className="mt-5 max-w-xl text-sm leading-5 text-brand-white/70 sm:text-base sm:leading-5"
+        className="mt-5 max-w-xl text-xs md:text-sm leading-5 text-brand-white/70 sm:text-base sm:leading-5"
       />
 
       <div className="mt-8 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row sm:gap-4">

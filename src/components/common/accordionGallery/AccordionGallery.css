@@ -1,4 +1,4 @@
-﻿.accordion-gallery {
+.accordion-gallery {
   --ag-accent: #ffffff;
   --ag-overlay: #060010;
   --ag-text: #ffffff;
@@ -180,22 +180,22 @@
   outline-offset: 2px;
 }
 
-@media (max-width: 520px) {
+@media (max-width: 520px), (pointer: coarse) and (max-width: 900px) {
   .accordion-gallery {
     flex-direction: column;
     perspective: none;
-    height: auto !important;
   }
   .ag-panel {
-    min-height: 120px;
+    min-height: 72px;
     transform: none !important;
   }
   .accordion-gallery .ag-panel__media {
     width: 100%;
-    height: var(--ag-media-size);
+    height: 100%;
+    min-height: 100%;
   }
   .ag-panel__desc {
-    -webkit-line-clamp: 2;
+    -webkit-line-clamp: 3;
   }
 }
 
