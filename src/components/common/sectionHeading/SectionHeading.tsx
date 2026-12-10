@@ -15,9 +15,9 @@ type SectionHeadingProps = {
 
 const variants: Record<SectionHeadingVariant, string> = {
   display:
-    "font-heading text-[clamp(2.2rem,6vw,4.5rem)] font-semibold leading-[0.92] tracking-[-0.045em] text-brand-white",
+    "font-heading text-[clamp(2rem,5.6vw,4rem)] font-semibold leading-[0.92] tracking-[-0.045em] text-brand-white",
   section: "section-title",
-  subsection: "font-heading text-xl font-semibold leading-tight tracking-[-0.02em] text-brand-white",
+  subsection: "font-heading text-lg font-semibold leading-tight tracking-[-0.02em] text-brand-white",
 };
 
 export default function SectionHeading({
