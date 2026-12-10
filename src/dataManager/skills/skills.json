@@ -1,17 +1,17 @@
 {
   "logos": [
-    { "name": "React", "src": "https://cdn.simpleicons.org/react/ABDAFF" },
-    { "name": "Next.js", "src": "https://cdn.simpleicons.org/nextdotjs/F6F8FF" },
-    { "name": "JavaScript", "src": "https://cdn.simpleicons.org/javascript/ABDAFF" },
-    { "name": "TypeScript", "src": "https://cdn.simpleicons.org/typescript/ABDAFF" },
-    { "name": "Node.js", "src": "https://cdn.simpleicons.org/nodedotjs/ABDAFF" },
-    { "name": "Express", "src": "https://cdn.simpleicons.org/express/F6F8FF" },
-    { "name": "MongoDB", "src": "https://cdn.simpleicons.org/mongodb/ABDAFF" },
-    { "name": "Git", "src": "https://cdn.simpleicons.org/git/ABDAFF" },
-    { "name": "Linux", "src": "https://cdn.simpleicons.org/linux/F6F8FF" },
-    { "name": "WordPress", "src": "https://cdn.simpleicons.org/wordpress/ABDAFF" },
-    { "name": "Figma", "src": "https://cdn.simpleicons.org/figma/ABDAFF" },
-    { "name": "Framer", "src": "https://cdn.simpleicons.org/framer/F6F8FF" }
+    { "name": "React", "icon": "react", "href": "https://react.dev", "color": "#61DAFB" },
+    { "name": "Next.js", "icon": "nextjs", "href": "https://nextjs.org", "color": "#F6F8FF" },
+    { "name": "JavaScript", "icon": "javascript", "href": "https://developer.mozilla.org/docs/Web/JavaScript", "color": "#F7DF1E" },
+    { "name": "TypeScript", "icon": "typescript", "href": "https://www.typescriptlang.org", "color": "#3178C6" },
+    { "name": "Node.js", "icon": "nodejs", "href": "https://nodejs.org", "color": "#5FA04E" },
+    { "name": "Express", "icon": "express", "href": "https://expressjs.com", "color": "#F6F8FF" },
+    { "name": "MongoDB", "icon": "mongodb", "href": "https://www.mongodb.com", "color": "#47A248" },
+    { "name": "Git", "icon": "git", "href": "https://git-scm.com", "color": "#F05032" },
+    { "name": "Linux", "icon": "linux", "href": "https://www.kernel.org", "color": "#FCC624" },
+    { "name": "WordPress", "icon": "wordpress", "href": "https://wordpress.org", "color": "#21759B" },
+    { "name": "Figma", "icon": "figma", "href": "https://www.figma.com", "color": "#F24E1E" },
+    { "name": "Framer Motion", "icon": "framer", "href": "https://www.framer.com/motion/", "color": "#F6F8FF" }
   ],
   "folders": [
     {
@@ -49,6 +49,5 @@
         { "name": "Basic Marketing", "category": "Growth" }
       ]
     }
-  ],
-  "note": "Hover the folders to see their containing skills"
+  ]
 }

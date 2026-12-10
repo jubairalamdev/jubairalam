@@ -1,0 +1,5 @@
+{
+  "image": "/images/hero/profile.png",
+  "primaryAction": { "href": "#projects" },
+  "secondaryAction": { "href": "#contact" }
+}

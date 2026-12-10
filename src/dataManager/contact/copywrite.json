@@ -1,0 +1,14 @@
+{
+  "subtitle": "Contact",
+  "title": "Let's build something together",
+  "description": "Have a project, an idea, or just want to say hi? Drop a message and I'll get back to you.",
+  "panel": {
+    "heading": "Get in touch",
+    "description": "Reach out through any channel below. I usually reply within a day."
+  },
+  "form": {
+    "heading": "Send a message",
+    "helper": "Fill out the note and I'll get back to you.",
+    "submitLabel": "Submit"
+  }
+}

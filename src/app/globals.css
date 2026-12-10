@@ -1,4 +1,4 @@
-@import "tailwindcss";
+﻿@import "tailwindcss";
 
 :root {
   --brand-blue: #1e3fd8;
@@ -32,7 +32,6 @@
   }
 }
 
-
 html {
   background: var(--background);
 }
@@ -57,4 +56,30 @@ h4,
 h5,
 h6 {
   font-family: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer components {
+  .section-shell {
+    @apply relative overflow-hidden bg-brand-ink px-5 py-20 sm:px-8 sm:py-24 lg:min-h-[100svh] lg:snap-start lg:snap-always lg:py-28;
+  }
+
+  .section-inner {
+    @apply relative mx-auto w-full max-w-6xl;
+  }
+
+  .section-eyebrow {
+    @apply font-sans text-xs font-semibold uppercase tracking-[0.28em] text-brand-sky/75;
+  }
+
+  .section-title {
+    @apply font-heading text-[clamp(2rem,5vw,3.5rem)] font-semibold leading-[0.98] tracking-[-0.04em] text-brand-white;
+  }
+
+  .section-copy {
+    @apply font-sans text-sm leading-6 text-brand-white/68 sm:text-base;
+  }
+
+  .section-note {
+    @apply font-sans text-sm text-brand-sky/60;
+  }
 }

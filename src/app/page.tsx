@@ -1,8 +1,8 @@
 ﻿import About from "@/components/pages/about/About";
+import ContactSection from "@/components/pages/contact/ContactSection";
 import Hero from "@/components/pages/hero/Hero";
 import Projects from "@/components/pages/projects/Projects";
 import Skills from "@/components/pages/skills/Skills";
-import ContactWithGlobe from "@/components/ui/contact-with-globe";
 
 export default function Home() {
   return (
@@ -11,7 +11,7 @@ export default function Home() {
       <About />
       <Skills />
       <Projects />
-      <ContactWithGlobe />
+      <ContactSection />
     </main>
   );
 }

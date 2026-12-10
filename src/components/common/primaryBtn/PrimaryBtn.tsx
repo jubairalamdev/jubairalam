@@ -1,50 +1,18 @@
-"use client";
+﻿import type { MouseEventHandler, ReactNode } from "react";
 
-import type { MouseEventHandler } from "react";
+import ActionButton from "@/components/common/actionButton/ActionButton";
 
-import { createActionHandler } from "../buttonAction";
-import SpecularButton, {
-  type SpecularButtonProps,
-} from "../specularButton/SpecularButton";
-
-export type PrimaryBtnProps = Omit<
-  SpecularButtonProps,
-  "tint" | "tintOpacity" | "textColor" | "lineColor" | "baseColor" | "idleIntensity"
-> & {
+type Props = {
   href?: string;
+  children: ReactNode;
+  className?: string;
+  icon?: ReactNode;
+  iconPosition?: "left" | "right";
+  external?: boolean;
+  type?: "button" | "submit" | "reset";
   onClick?: MouseEventHandler<HTMLButtonElement>;
 };
 
-export default function PrimaryBtn({
-  href,
-  onClick,
-  size = "md",
-  className = "",
-  children,
-  ...rest
-}: PrimaryBtnProps) {
-  return (
-    <SpecularButton
-      {...rest}
-      size={size}
-      radius={14}
-      tint="#f6f8ff"
-      tintOpacity={1}
-      textColor="#05070d"
-      lineColor="#ffffff"
-      baseColor="#abdaff"
-      intensity={1}
-      idleIntensity={0.5}
-      shineSize={12}
-      shineFade={38}
-      thickness={1.2}
-      glow={0.9}
-      followMouse={false}
-      proximity={240}
-      className={["font-medium", className].filter(Boolean).join(" ")}
-      onClick={createActionHandler(href, onClick)}
-    >
-      {children}
-    </SpecularButton>
-  );
+export default function PrimaryBtn(props: Props) {
+  return <ActionButton variant="primary" {...props} />;
 }

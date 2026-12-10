@@ -1,0 +1,13 @@
+{
+  "image": {
+    "src": "/about/mask-image.jpg",
+    "maskSrc": "/about/mask.svg",
+    "alt": "Portrait of Jubair Alam"
+  },
+  "highlights": [
+    { "label": "Focus", "value": "Frontend & Full-Stack Web" },
+    { "label": "Approach", "value": "Clean UI, real-world solutions" }
+  ],
+  "primaryAction": { "href": "#contact" },
+  "secondaryAction": { "href": "https://github.com/jubairalamdev", "external": true }
+}

@@ -1,0 +1,11 @@
+{
+  "subtitle": "About Me",
+  "heading": "Design-minded developer, building with purpose.",
+  "paragraphs": [
+    "I'm Jubair Alam, a web developer who enjoys turning ideas into clean, useful, and memorable digital experiences.",
+    "I care about both how things work and how they feel — blending solid frontend engineering with an eye for design, detail, and usability."
+  ],
+  "portraitNote": "Hover the portrait for a little surprise.",
+  "primaryAction": { "label": "Let's talk" },
+  "secondaryAction": { "label": "GitHub" }
+}

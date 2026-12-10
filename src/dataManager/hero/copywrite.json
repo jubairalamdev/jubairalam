@@ -1,15 +1,8 @@
 {
-  "image": "/images/hero/profile.png",
   "imageAlt": "Portrait of Jubair Alam",
   "heading": "Jubair Alam Alif",
   "designation": "Mern AI engineer & Wordpress developer",
   "text": "I build fast, accessible, and thoughtfully designed digital products, turning complex ideas into clean experiences that feel effortless.",
-  "primaryAction": {
-    "label": "View My Work",
-    "href": "#projects"
-  },
-  "secondaryAction": {
-    "label": "Let's Talk",
-    "href": "#contact"
-  }
+  "primaryAction": { "label": "View My Work" },
+  "secondaryAction": { "label": "Let's Talk" }
 }
