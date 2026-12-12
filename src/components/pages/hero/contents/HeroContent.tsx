@@ -1,6 +1,9 @@
-﻿import Image from "next/image";
+﻿"use client";
+
+import Image from "next/image";
 
 import Description from "@/components/common/description/Description";
+import FadeContent from "@/components/common/fadeContent/FadeContent";
 import PrimaryBtn from "@/components/common/primaryBtn/PrimaryBtn";
 import SecondaryBtn from "@/components/common/secondaryBtn/SecondaryBtn";
 import SectionHeading from "@/components/common/sectionHeading/SectionHeading";
@@ -27,17 +30,26 @@ export default function HeroContent({
   secondaryAction,
 }: HeroContentProps) {
   return (
-    <div className="relative z-10 mx-auto flex h-full w-full max-w-6xl flex-col items-center justify-end px-5 pb-6 text-center sm:px-8 sm:pb-14 lg:pb-10">
+    <div className="relative z-10 mx-auto flex min-h-[100svh] w-full max-w-6xl flex-col items-center justify-center px-5 pb-10 pt-24 text-center sm:px-8 sm:pb-14 sm:pt-0 lg:pb-10">
       <div className="relative mb-6 shrink-0 sm:mb-7">
-        <Image
-          src={image}
-          alt={imageAlt}
-          width={1500}
-          height={1500}
-          preload
-          fetchPriority="high"
-          className="relative z-[1] -mb-22 w-84 mask-b-from-70% mask-b-to-100% sm:w-112"
-        />
+        <FadeContent
+          effect="mist"
+          duration={1.8}
+          ease="power2.out"
+          threshold={0.1}
+          trigger="mount"
+          once
+        >
+          <Image
+            src={image}
+            alt={imageAlt}
+            width={1500}
+            height={1500}
+            preload
+            fetchPriority="high"
+            className="relative z-[1] -mb-22 w-84 mask-b-from-70% mask-b-to-100% sm:w-112"
+          />
+        </FadeContent>
       </div>
 
       <div className="relative z-[2] flex flex-col items-center">
