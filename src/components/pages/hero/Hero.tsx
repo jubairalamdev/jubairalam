@@ -15,7 +15,7 @@ export default function Hero() {
   return (
     <section
       aria-labelledby="hero-heading"
-      className="relative isolate h-[100svh] max-h-[1100px] w-full overflow-hidden bg-brand-ink lg:snap-start lg:snap-always"
+      className="relative isolate flex min-h-[80svh] w-full flex-col justify-center overflow-hidden bg-brand-ink lg:snap-start lg:snap-always"
     >
       <HeroBackground />
       <HeroContent {...hero} />

@@ -60,7 +60,7 @@ h6 {
 
 @layer components {
   .section-shell {
-    @apply relative overflow-hidden bg-brand-ink px-5 py-20 sm:px-8 sm:py-24 lg:min-h-[100svh] lg:snap-start lg:snap-always lg:py-28;
+    @apply relative flex min-h-[100svh] flex-col justify-center overflow-hidden bg-brand-ink px-5 py-20 sm:px-8 sm:py-24 lg:snap-start lg:snap-always lg:py-28;
   }
 
   .section-inner {
