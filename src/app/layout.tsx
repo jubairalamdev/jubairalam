@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Bricolage_Grotesque, Poppins } from "next/font/google";
 
 import "./globals.css";
@@ -19,6 +19,10 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   title: "Jubair Alam Alif",
   description: "Next Generation AI Web Engineer",
+  icons: {
+    icon: "/logo/logo.png",
+    apple: "/logo/logo.png",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -27,7 +31,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${bricolage.variable} ${poppins.variable} h-full antialiased`}
     >
-      <body className="">
+      <body id="home" className="bg-brand-ink">
         {children}
       </body>
     </html>
